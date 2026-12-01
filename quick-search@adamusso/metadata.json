@@ -1,0 +1,11 @@
+{
+  "uuid": "quick-search@adamusso",
+  "name": "Quick Search",
+  "description": "Spotlight-style search bar on Super+Space: apps, open windows, files, settings, safely removing external drives, a calculator and web search in one floating box.\n\nEnter on a calculator result copies it to the clipboard. Super+Space is also GNOME's default shortcut for switching input sources; if you use more than one keyboard layout, change one of the two shortcuts.",
+  "shell-version": [
+    "50"
+  ],
+  "settings-schema": "org.gnome.shell.extensions.quick-search",
+  "url": "https://github.com/ADAMUSSO/quick-search",
+  "version-name": "1.0"
+}

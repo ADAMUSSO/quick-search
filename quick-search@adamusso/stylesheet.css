@@ -1,0 +1,229 @@
+/* Quick Search: Spotlight-style frosted glass.
+   Behind the panel is a blurred one-off snapshot of the screen; the panel
+   is translucent, so the blurred wallpaper and windows show through. */
+
+/* --- background behind the panel --- */
+
+.qsearch-backdrop {
+  background-color: rgba(0, 0, 0, 0.10);
+}
+
+/* --- panel --- */
+
+.qsearch-panel {
+  width: 720px;
+  color: rgba(255, 255, 255, 0.94);
+  /* Opacity comes from the preferences (panel-opacity); this is the fallback */
+  background-color: rgba(38, 38, 46, 0.74);
+  border: 1px solid rgba(255, 255, 255, 0.14);
+  border-radius: 26px;
+  box-shadow: 0 32px 90px 0 rgba(0, 0, 0, 0.45);
+}
+
+/* --- search entry row --- */
+
+.qsearch-entry-row {
+  padding: 18px 24px 18px 22px;
+  spacing: 14px;
+}
+
+.qsearch-entry-icon {
+  icon-size: 22px;
+  color: rgba(255, 255, 255, 0.50);
+}
+
+.qsearch-entry,
+.qsearch-entry:hover,
+.qsearch-entry:focus {
+  font-size: 22px;
+  font-weight: 400;
+  color: #ffffff;
+  background-color: transparent;
+  border: none;
+  border-radius: 0;
+  box-shadow: none !important;
+  padding: 2px 0;
+  caret-color: -st-accent-color;
+  selection-background-color: st-transparentize(-st-accent-color, 0.45);
+  selected-color: #ffffff;
+}
+
+.qsearch-entry StLabel.hint-text {
+  color: rgba(255, 255, 255, 0.34);
+  margin-left: 0;
+}
+
+.qsearch-separator {
+  height: 1px;
+  background-color: rgba(255, 255, 255, 0.08);
+}
+
+/* --- results --- */
+
+.qsearch-scroll {
+  -st-vfade-offset: 24px;
+}
+
+.qsearch-results {
+  padding: 6px 10px 10px 10px;
+}
+
+.qsearch-section {
+  padding: 12px 12px 6px 12px;
+  border-radius: 8px;
+}
+
+.qsearch-section-title {
+  font-size: 12px;
+  font-weight: 600;
+  color: rgba(255, 255, 255, 0.42);
+}
+
+.qsearch-section-more {
+  font-size: 12px;
+  font-weight: 600;
+  color: transparent;
+}
+.qsearch-section:hover .qsearch-section-title {
+  color: rgba(255, 255, 255, 0.62);
+}
+.qsearch-section:hover .qsearch-section-more {
+  color: st-lighten(-st-accent-color, 12%);
+}
+
+/* one-line result */
+.qsearch-row {
+  padding: 8px 12px;
+  border-radius: 12px;
+}
+.qsearch-row:selected {
+  background-color: rgba(255, 255, 255, 0.12);
+}
+
+.qsearch-row-box {
+  spacing: 12px;
+}
+
+.qsearch-row-icon {
+  width: 28px;
+  height: 28px;
+}
+
+.qsearch-row-title {
+  font-size: 14px;
+  font-weight: 500;
+  color: rgba(255, 255, 255, 0.95);
+}
+
+.qsearch-row-subtitle {
+  font-size: 13px;
+  color: rgba(255, 255, 255, 0.40);
+}
+.qsearch-row:selected .qsearch-row-subtitle {
+  color: rgba(255, 255, 255, 0.55);
+}
+
+.qsearch-row-badge {
+  font-size: 11px;
+  font-weight: 600;
+  color: rgba(255, 255, 255, 0.55);
+  background-color: rgba(255, 255, 255, 0.07);
+  border-radius: 6px;
+  padding: 2px 7px;
+}
+
+/* --- calculator card --- */
+
+.qsearch-calc {
+  padding: 18px 12px 16px 12px;
+  border-radius: 16px;
+  background-color: rgba(255, 255, 255, 0.04);
+}
+.qsearch-calc:selected {
+  background-color: rgba(255, 255, 255, 0.12);
+}
+
+.qsearch-calc-box {
+  spacing: 18px;
+}
+
+.qsearch-calc-column {
+  width: 280px;
+  spacing: 6px;
+}
+
+.qsearch-calc-expression {
+  font-size: 22px;
+  font-weight: 400;
+  color: rgba(255, 255, 255, 0.80);
+}
+
+.qsearch-calc-result {
+  font-size: 28px;
+  font-weight: 700;
+  color: #ffffff;
+}
+
+.qsearch-calc-caption {
+  font-size: 11px;
+  font-weight: 600;
+  color: rgba(255, 255, 255, 0.38);
+}
+
+.qsearch-calc-arrow {
+  icon-size: 20px;
+  color: rgba(255, 255, 255, 0.35);
+}
+
+/* --- footer --- */
+
+.qsearch-footer {
+  padding: 9px 14px 9px 20px;
+  spacing: 8px;
+  background-color: rgba(0, 0, 0, 0.16);
+  border-radius: 0 0 25px 25px;
+}
+
+.qsearch-footer-brand {
+  spacing: 8px;
+}
+
+.qsearch-footer-icon {
+  icon-size: 14px;
+  color: rgba(255, 255, 255, 0.40);
+}
+
+.qsearch-footer-text {
+  font-size: 12px;
+  color: rgba(255, 255, 255, 0.45);
+}
+
+.qsearch-footer-action {
+  font-size: 12px;
+  font-weight: 600;
+  color: rgba(255, 255, 255, 0.88);
+}
+
+.qsearch-footer-divider {
+  width: 1px;
+  height: 14px;
+  margin: 0 6px;
+  background-color: rgba(255, 255, 255, 0.14);
+}
+
+.qsearch-keycap {
+  font-size: 11px;
+  font-weight: 600;
+  color: rgba(255, 255, 255, 0.78);
+  background-color: rgba(255, 255, 255, 0.10);
+  border-radius: 6px;
+  padding: 2px 7px;
+}
+
+/* --- smooth selection transitions (St runs them only on state changes) --- */
+
+.qsearch-row,
+.qsearch-calc,
+.qsearch-section {
+  transition-duration: 120ms;
+}

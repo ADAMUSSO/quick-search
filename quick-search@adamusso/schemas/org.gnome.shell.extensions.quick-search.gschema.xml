@@ -1,0 +1,56 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<schemalist>
+  <schema id="org.gnome.shell.extensions.quick-search"
+          path="/org/gnome/shell/extensions/quick-search/">
+    <key name="toggle-search" type="as">
+      <default><![CDATA[['<Super>space']]]></default>
+      <summary>Open or close the search box</summary>
+    </key>
+
+    <!-- background -->
+    <key name="blur-background" type="b">
+      <default>true</default>
+      <summary>Blur the screen behind the search box</summary>
+    </key>
+    <key name="blur-radius" type="i">
+      <range min="4" max="64"/>
+      <default>24</default>
+      <summary>Blur strength (radius in pixels)</summary>
+    </key>
+    <key name="background-dim" type="d">
+      <range min="0" max="0.7"/>
+      <default>0.22</default>
+      <summary>How much the screen behind the search box is darkened (0–0.7)</summary>
+    </key>
+
+    <!-- panel -->
+    <key name="panel-opacity" type="d">
+      <range min="0.5" max="1"/>
+      <default>0.74</default>
+      <summary>Opacity of the search box over a blurred background (0.5–1)</summary>
+    </key>
+    <key name="results-height" type="i">
+      <range min="240" max="720"/>
+      <default>440</default>
+      <summary>Height of the results list while typing, in pixels</summary>
+    </key>
+
+    <!-- results -->
+    <key name="show-calculator" type="b">
+      <default>true</default>
+      <summary>Show the calculator card for math expressions</summary>
+    </key>
+    <key name="show-windows" type="b">
+      <default>true</default>
+      <summary>Show matching open windows</summary>
+    </key>
+    <key name="show-drives" type="b">
+      <default>true</default>
+      <summary>Offer safely removing external drives</summary>
+    </key>
+    <key name="web-search-url" type="s">
+      <default>'https://www.google.com/search?q=%s'</default>
+      <summary>Web search URL, %s is replaced by the query</summary>
+    </key>
+  </schema>
+</schemalist>
